@@ -1,7 +1,18 @@
+import { Suspense } from "react";
+
+import { Studio } from "@/components/studio";
+import { LocaleProvider } from "@/i18n/provider";
+
 export default function HomePage() {
   return (
-    <main className="grid min-h-dvh place-items-center">
-      <h1 className="text-2xl font-medium tracking-tight">Sunstudy</h1>
-    </main>
+    <Suspense
+      fallback={
+        <main className="grid min-h-dvh place-items-center font-serif text-3xl">SunStudy</main>
+      }
+    >
+      <LocaleProvider>
+        <Studio />
+      </LocaleProvider>
+    </Suspense>
   );
 }

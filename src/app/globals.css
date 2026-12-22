@@ -1,7 +1,41 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --color-paper: #e7e1d4;
+  --color-floor: #f7f3ea;
+  --color-ink: #241f1a;
+  --color-muted: #6d655c;
+  --color-line: #d3cbbd;
+  --color-sun: #efb23e;
+  --color-spot: #c24d2c;
+  --color-glass: #9eb4be;
+  --color-linen: #e4d6c4;
+  --color-pillow: #f6f1e8;
+  --color-wood: #c4a07a;
+  --color-wood-dark: #8d6b45;
+}
+
 html,
 body {
-  height: 100%;
+  min-height: 100%;
   margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+html[lang="ja"] {
+  --font-sans: var(--font-noto-sans-jp), "Hiragino Sans", "Noto Sans JP", sans-serif;
+  --font-serif: var(--font-noto-serif-jp), "Hiragino Mincho ProN", "Noto Serif JP", serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-spot);
+  outline-offset: 2px;
+}
+
+button:disabled {
+  cursor: not-allowed;
 }
