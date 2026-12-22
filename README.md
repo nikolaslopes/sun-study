@@ -1,6 +1,6 @@
 # SunStudy
 
-SunStudy shows where the sun lands in a room. It runs entirely in the browser, with no backend. Pick a Brazilian city, a window wall, and a spot on the floor. The plan shows the sun patch for that day and hour, and the year strip shows how many hours of direct sun reach the spot. The room view shows the same hour in 3D.
+SunStudy demonstrates the sun's path within a room. It operates completely client-side, requiring no server component. Select a Brazilian metropolis, a side with a window, and a location on the floor. The layout illustrates the sun's illumination for the specified day and time, while the yearly band indicates the total duration of direct sunlight hitting that area. The room perspective renders the same hour in three dimensions.
 
 ![SunStudy plan, with the sun patch, furniture, controls, and the year strip](docs/studio.jpg)
 
